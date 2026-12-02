@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pr' Janezovih · kmetija · zabojček do vrat</title>
 <meta name="description" content="Jabolka, hruške, krompir in zelenjava s kmetije Pr' Janezovih. Sestavite zabojček, pripeljemo ga do vaših vrat.">
-<link rel="icon" href="img/logo.png">
+<link rel="icon" href="img/favicon.png">
 <meta name="theme-color" content="#f5efe3">
 <meta name="robots" content="noindex">
 <meta property="og:title" content="Pr' Janezovih · zabojček s kmetije do vrat">
@@ -208,7 +208,7 @@ footer{padding:3.5rem 0 6rem;font-size:.92rem;color:var(--ink-2)}
 
 <header id="top">
   <div class="wrap nav">
-    <a class="brand" href="#top"><img src="img/logo.png" alt="Pr' Janezovih kmetija"><b>Pr' Janezovih</b></a>
+    <a class="brand" href="#top"><img src="img/logo.webp" alt="Pr' Janezovih kmetija"><b>Pr' Janezovih</b></a>
     <ul>
       <li><a href="#pridelki">Pridelki</a></li>
       <li><a href="#kako">Kako poteka</a></li>
@@ -236,8 +236,8 @@ footer{padding:3.5rem 0 6rem;font-size:.92rem;color:var(--ink-2)}
       </div>
     </div>
     <div class="hero-media">
-      <div class="frame"><img id="heroImg" src="img/hero.jpg" alt="Lesen zabojček z jabolki, hruškami in krompirjem na mizi pred kmečko hišo"></div>
-      <div class="seal" id="seal"><img src="img/logo.png" alt=""></div>
+      <div class="frame"><img id="heroImg" src="img/hero.webp" alt="Lesen zabojček z jabolki, hruškami in krompirjem na mizi pred kmečko hišo"></div>
+      <div class="seal" id="seal"><img src="img/logo.webp" alt=""></div>
     </div>
   </div>
 </section>
@@ -252,7 +252,7 @@ footer{padding:3.5rem 0 6rem;font-size:.92rem;color:var(--ink-2)}
       <ul class="rows" id="rows"></ul>
     </div>
     <aside class="crate" aria-live="polite">
-      <img class="art" id="crateArt" src="img/zabojcek.png" alt="Lesen zabojček z jabolki, hruškami in krompirjem">
+      <img class="art" id="crateArt" src="img/zabojcek.webp" alt="Lesen zabojček z jabolki, hruškami in krompirjem">
       <h3>Vaš zabojček</h3>
       <p class="empty" id="empty">Še prazen. Dodajte pridelke na levi.</p>
       <ul id="list"></ul>
@@ -264,7 +264,7 @@ footer{padding:3.5rem 0 6rem;font-size:.92rem;color:var(--ink-2)}
 </section>
 
 <section class="orchard" aria-label="Sadovnjak">
-  <img id="orchImg" src="img/sadovnjak.jpg" alt="Jesenski sadovnjak z jabolki v travi in lesenimi zaboji">
+  <img id="orchImg" src="img/sadovnjak.webp" alt="Jesenski sadovnjak z jabolki v travi in lesenimi zaboji">
   <div class="wrap">
     <div>
       <h2 class="rv">Iz našega sadovnjaka naravnost k vam.</h2>
@@ -275,7 +275,7 @@ footer{padding:3.5rem 0 6rem;font-size:.92rem;color:var(--ink-2)}
 
 <section class="how" id="kako">
   <div class="wrap how-grid">
-    <div class="how-media rv"><img src="img/dostava.jpg" alt="Zabojček zelenjave in jabolk na pragu hiše"></div>
+    <div class="how-media rv"><img src="img/dostava.webp" alt="Zabojček zelenjave in jabolk na pragu hiše"></div>
     <div>
       <span class="lbl">Kako poteka</span>
       <h2>Trije koraki do polne kleti.</h2>
@@ -312,7 +312,7 @@ footer{padding:3.5rem 0 6rem;font-size:.92rem;color:var(--ink-2)}
 
 <footer>
   <div class="wrap foot">
-    <img src="img/logo.png" alt="Pr' Janezovih kmetija">
+    <img src="img/logo.webp" alt="Pr' Janezovih kmetija">
     <div>Kmetija Pr' Janezovih · dostava domačih pridelkov<br>Naslov in telefon dopolnimo</div>
     <a class="tlink" href="#top">Na vrh</a>
   </div>
@@ -331,7 +331,7 @@ const P=[
 function chkPics(){const r=document.getElementById('rows');if(r&&r.querySelectorAll('.pic.none').length===r.querySelectorAll('.pic').length)r.classList.add('nopics')}
 const Q={}; const eur=v=>v.toFixed(2).replace('.',',')+' €';
 const rows=document.getElementById('rows');
-rows.innerHTML=P.map((p,i)=>`<li class="row rv" data-id="${p.id}"><span class="no">${String(i+1).padStart(2,'0')}</span><span class="pic"><img src="img/${p.slika}.png" alt="" onerror="this.parentNode.classList.add('none');chkPics()"></span><div><h3>${p.ime}</h3><small>${p.opis}</small></div><span class="price"><b>${eur(p.cena)}</b> / kg</span><div class="step"><button type="button" data-d="-1" aria-label="Manj ${p.ime}">−</button><output>0 kg</output><button type="button" data-d="1" aria-label="Več ${p.ime}">+</button></div></li>`).join('');
+rows.innerHTML=P.map((p,i)=>`<li class="row rv" data-id="${p.id}"><span class="no">${String(i+1).padStart(2,'0')}</span><span class="pic"><img src="img/${p.slika}.webp" alt="" onerror="this.parentNode.classList.add('none');chkPics()"></span><div><h3>${p.ime}</h3><small>${p.opis}</small></div><span class="price"><b>${eur(p.cena)}</b> / kg</span><div class="step"><button type="button" data-d="-1" aria-label="Manj ${p.ime}">−</button><output>0 kg</output><button type="button" data-d="1" aria-label="Več ${p.ime}">+</button></div></li>`).join('');
 rows.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const r=b.closest('.row');const id=r.dataset.id;const step=+b.dataset.d*(id==='kro'?5:2);Q[id]=Math.max(0,(Q[id]||0)+step);r.querySelector('output').textContent=Q[id]+' kg';r.classList.toggle('on',Q[id]>0);render()});
 function render(){
  const items=P.filter(p=>Q[p.id]>0);const tot=items.reduce((s,p)=>s+p.cena*Q[p.id],0);const kg=items.reduce((s,p)=>s+Q[p.id],0);
